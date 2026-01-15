@@ -1,0 +1,104 @@
+
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+
+.user-card {
+  width: 380px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+}
+
+
+.user-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.back-btn {
+  padding: 4px 10px;
+}
+
+.user-id {
+  color: #666;
+  font-size: 13px;
+}
+
+
+.avatar {
+  display: flex;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.avatar img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #3f51b5;
+}
+
+.avatar-fallback {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #3f51b5;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.user-body {
+  margin-top: 10px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #ddd;
+}
+
+.label {
+  font-weight: 600;
+  color: #444;
+}
+
+.value {
+  color: #666;
+}
+
+.user-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.user-actions button {
+  width: 48%;
+  border-radius: 20px;
+}
+
+.alert {
+  width: 300px;
+  text-align: center;
+}
+
+
+
+.user-card{
+    background: linear-gradient(135deg, #fc5c7d,#6a82fb);
+}

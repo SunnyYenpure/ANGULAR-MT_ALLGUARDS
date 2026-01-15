@@ -1,0 +1,25 @@
+.user-item .d-flex {
+  align-items: center;
+}
+
+
+.user-item img {
+  margin-right: 16px;   
+  padding: 3px;         
+  background: #fff;
+  border: 2px solid #dee2e6;
+}
+
+.user-item h6,
+.user-item small {
+  padding-left: 4px;
+}
+
+// .user-item {
+//   padding: 14px 18px;
+//   background: linear-gradient( to right #2193b0,#2193b0,#6dd5ed);
+// }
+
+.list{
+  background: linear-gradient(#2193b0, #2193b0,#dee2e6);
+}

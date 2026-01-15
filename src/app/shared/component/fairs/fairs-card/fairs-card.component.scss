@@ -1,0 +1,41 @@
+.fair-card {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.fair-card:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.fair-card h3 {
+  color: #333;
+  font-size: 18px;
+  font-weight: 600;
+}
+.fair-card p {
+  color: #555;
+  font-size: 14px;
+}
+
+.active-fair {
+  border-color:red;
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+}
+
+.fair-card .bg-white {
+  border: 1px solid #f1f1f1;
+}
+
+.fair-card .bg-white{
+    border :2px solid #333
+}
+
+
+
+.card{
+    background: linear-gradient(#0d6efd ,#555,#e0e0e0);
+}

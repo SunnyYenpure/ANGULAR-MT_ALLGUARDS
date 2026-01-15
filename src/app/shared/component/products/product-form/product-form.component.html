@@ -1,0 +1,122 @@
+<div class="card">
+  <div class="card-body">
+    <form #productForm="ngForm" (ngSubmit)="onproductadd()">
+      <div class="form-group mb-3">
+        <label>Product Name*</label>
+        <input
+          type="text"
+          class="form-control"
+          name="name"
+          ngModel
+          required
+          minlength="3"
+          #name="ngModel"
+        />
+        
+        
+
+        <strong *ngIf="name.touched && name.invalid">
+          Product name is required (min 3 characters)
+        </strong>
+      </div>
+
+      <div class="form-group mb-3">
+        <label>Price*</label>
+        <input
+          required
+          type="number"
+          class="form-control"
+          name="price"
+          ngModel
+          min="1"
+          #price="ngModel"
+        />
+
+        <strong *ngIf="price.touched && price.invalid">
+          Price must be greater than 0
+        </strong>
+      </div>
+
+      <div class="form-group mb-3">
+        <label>Image URL*</label>
+        <input
+          required
+          type="text"
+          class="form-control"
+          name="imageUrl"
+          ngModel
+          #imageUrl="ngModel"
+        />
+
+        <strong *ngIf="imageUrl.touched && imageUrl.invalid">
+          Image URL is required
+        </strong>
+      </div>
+
+      <div class="form-group mb-3">
+        <label>Category*</label>
+        <select
+          class="form-control"
+          name="category"
+          ngModel
+          required
+          #category="ngModel"
+        >
+          <option value="">Select</option>
+          <option>Electronics</option>
+          <option>Mobiles</option>
+          <option>Laptops</option>
+        </select>
+
+        <strong *ngIf="category.touched && category.invalid">
+          Please select a category
+        </strong>
+      </div>
+
+      <div class="form-group mb-3">
+        <label>Description*</label>
+        <textarea
+          class="form-control"
+          rows="3"
+          name="description"
+          ngModel
+          required
+          minlength="10"
+          #description="ngModel"
+        ></textarea>
+
+        <strong *ngIf="description.touched && description.invalid">
+           Description Atlest 10 Character..!!
+        </strong>
+      </div>
+
+      <div class="form-check mb-3">
+        <input
+          required
+          class="form-check-input"
+          type="checkbox"
+          name="inStock"
+          ngModel
+        />
+        <label class="form-check-label">In Stock</label>
+      </div>
+
+      <button 
+      type="submit"
+      *ngIf="!isineditmode"
+      class="btn btn-primary btn-block" type="submit">
+        Save Product
+      </button>
+
+      <button 
+      type="button"
+      *ngIf="isineditmode"
+    (click)="onproductupdate()"
+      class="btn btn-primary btn-block" type="button">
+        Update Product
+      </button>
+    </form>
+  </div>
+</div>
+
+

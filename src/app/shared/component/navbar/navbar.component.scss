@@ -1,0 +1,43 @@
+.navbar-nav .nav-link {
+  color: #555;
+  font-weight: 500;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd;
+}
+
+/* Active menu */
+.navbar-nav .active-link .nav-link {
+  color: #0d6efd;
+  background-color: #e7f1ff;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link {
+  color: #555;
+  font-weight: 500;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+
+.navbar-nav .nav-link:hover {
+  color:pink;   
+}
+
+
+.navbar-nav .active-link .nav-link {
+  color:pink;              
+  background-color: #fff3e0;   
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+
+.navbar{
+  background: linear-gradient(#ff7e5f,#feb47b);
+}
